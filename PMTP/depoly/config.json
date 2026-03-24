@@ -1,0 +1,13 @@
+{
+    "architectures": [
+      "MedusaModel"
+    ],
+    "model_type": "medusa",
+    "hidden_size": 2048,
+    "vocab_size": 151936,
+    "num_tokens": 9,
+    "rms_norm_eps": 1e-06,
+    "intermediate_size": 6144,
+    "num_hidden_layers": 0,
+    "logit_scale": 1.0
+}
