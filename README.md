@@ -21,6 +21,7 @@ Replace the original vllm environment with the new vllm environment
 
 ## Model Splitting
 python model_extract.py  
+add config.json in mtp heads dir
 
 ## Deployment Script
 sh deploy_mtp.sh  
